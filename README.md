@@ -35,6 +35,17 @@ The final technologies will be documented as the implementation takes shape.
 - **AI/ML:** To be decided based on the project requirements
 - **Version Control:** Git and GitHub
 
+## Development Roadmap
+
+- [ ] Define the project use case and requirements.
+- [ ] Identify a suitable data source or dataset.
+- [ ] Build the initial data ingestion workflow.
+- [ ] Add data cleaning and validation.
+- [ ] Transform and prepare data for analysis.
+- [ ] Explore an appropriate AI/ML approach.
+- [ ] Build a simple interface for presenting results.
+- [ ] Add documentation, examples, and tests.
+
 ## Getting Started
 
 The implementation is currently in progress. Setup instructions and usage examples will be added once the application structure is ready.
